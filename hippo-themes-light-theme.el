@@ -81,7 +81,7 @@
             (compilation-info :underline t :foreground ,hippo-theme-const)
             (highlight :background "DarkSeaGreen1")
             (marginalia-documentation :background unspecified :slant italic) ;; remove background
-            (region :background ,hippo-theme-region)
+            (region :background ,hippo-theme-region :foreground "black")
             (secondary-selection :background "PaleTurquoise" :foreground "orange")
             (whitespace-indentation :background "LightYellow" :foreground "LightGray")
             ;; (font-lock-negation-char-face :foreground "#e8e2b7")

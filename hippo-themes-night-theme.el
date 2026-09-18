@@ -80,7 +80,7 @@
             (compilation-info :underline t :foreground ,hippo-theme-const)
             (highlight :background "gray30")
             (marginalia-documentation :background unspecified :slant italic) ;; remove background
-            (region :background ,hippo-theme-region)
+            (region :background ,hippo-theme-region :foreground "white")
             (secondary-selection :background "deep sky blue" :foreground "#f6f3e8")
             (whitespace-indentation :background "LightYellow" :foreground "lightgray")
             ;; (font-lock-negation-char-face :foreground "#e8e2b7")
