@@ -67,6 +67,7 @@
             (cursor :background ,"orange")
             (fringe :background ,hippo-theme-bg)
             (mode-line :foreground "black" :background ,hippo-theme-modeline-bg :box nil :height 0.85)
+            (mode-line-active :inherit mode-line)
             (mode-line-inactive :foreground "royal blue" :background ,hippo-theme-modeline-bg :box nil :height 0.85)
             (mode-line-buffer-id :box nil :weight bold)
             (header-line :foreground ,hippo-theme-fg :background ,hippo-theme-modeline-bg :box nil :height 0.85)
