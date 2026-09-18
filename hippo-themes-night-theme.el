@@ -49,7 +49,6 @@
       (hippo-theme-error "#ff4500")
       (hippo-theme-builtin "#ff55ff")
       (hippo-theme-string "lime green")
-      (hippo-theme-blue-3 "blue")
       (hippo-theme-region "gray30")
       (hippo-theme-shadow "gray80")
       (hippo-theme-highlight "RoyalBlue4")

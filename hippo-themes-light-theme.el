@@ -49,7 +49,6 @@
       (hippo-theme-error "#FF0000")
       (hippo-theme-builtin "#7F0055")
       (hippo-theme-string "#2A00FF")
-      (hippo-theme-blue-3 "#758BC6")
       (hippo-theme-region "LightBlue")
       (hippo-theme-shadow "grey30")
       (hippo-theme-highlight "azure")
